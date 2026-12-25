@@ -22,8 +22,8 @@ public class AutoCreep extends LinearOpMode {
 
     private final PoseFactory poseFactory = PoseFactory.degrees();
 
-    private final Pose start = poseFactory.of(132, 10, 180);
-    private final Pose path1 = poseFactory.of(131, 21, 180);
+    private final Pose start = poseFactory.of(144-132, 144-10, 0);
+    private final Pose path1 = poseFactory.of(144-131, 144-21, 0);
 
     @Override
     public void runOpMode() {
