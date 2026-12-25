@@ -41,7 +41,7 @@ public final class RobotConstants {
     /* ==================== 云台 ==================== */
     public static final double SERVO_TRAVEL_DEG = 320.0;
 
-    public static final double SMALL_GEAR_RATIO = 1.17;
+    public static final double SMALL_GEAR_RATIO = 1.19;
     public static final double SMALL_RANGE_DEG = 100.0;
     public static final double SMALL_GIMBAL_SIGN = 1.0;
 
@@ -81,9 +81,9 @@ public final class RobotConstants {
     public static final double START_Y_IN = 24.0;
     public static final double START_HEADING_DEG = 0.0;
 
-    public static final double RESET_X_IN = 59.37;
-    public static final double RESET_Y_IN = 37.48;
-    public static final double RESET_HEADING_DEG = 90.0;
+    public static final double RESET_X_IN = 7.46;//modified
+    public static final double RESET_Y_IN = 15.35/2;
+    public static final double RESET_HEADING_DEG = 0;
 
     /* ==================== 自瞄 ==================== */
     public static final double AIM_TARGET_X = 60.0;

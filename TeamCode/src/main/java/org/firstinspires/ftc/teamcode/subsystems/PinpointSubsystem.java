@@ -72,6 +72,13 @@ public class PinpointSubsystem {
         }
     }
 
+
+    public void resetHeading() {
+        if (!poseValid) return;
+        pinpoint.setHeading(0.0, AngleUnit.DEGREES);
+        headingDeg = 0.0;
+    }
+
     /** Share：在设备 READY 时把位置重置到手动程序约定的点。 */
     public boolean resetPose() {
         if (!ready

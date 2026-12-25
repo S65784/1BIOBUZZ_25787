@@ -111,6 +111,7 @@ public class go extends OpMode {
         // 2. START：重置底盘无头方向
         if (startEdge.rose(gamepad1.start)) {
             bot.drive.resetYaw();
+            bot.pinpoint.resetHeading();
         }
 
         // 3. 无头底盘
